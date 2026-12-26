@@ -1,0 +1,28 @@
+# Builds and tests without original game data; tests that need it are skipped
+name: build
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  zig:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - run: powershell -ExecutionPolicy Bypass -File tools\setup.ps1
+      - run: .tools\venv\Scripts\ctest --test-dir build\release --output-on-failure
+      - run: .tools\venv\Scripts\ctest --test-dir build\zig --output-on-failure
+      - run: python tools\package.py test
+      - uses: actions/upload-artifact@v7
+        with: { name: black-crypt-sdl-windows, path: dist/*.zip }
+  msvc:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: cmake -S . -B build
+      - run: cmake --build build --config Release --parallel
+      - run: ctest --test-dir build -C Release --output-on-failure

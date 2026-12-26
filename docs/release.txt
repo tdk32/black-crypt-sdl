@@ -1,0 +1,17 @@
+BLACK CRYPT SDL
+Unofficial fan remake of the Amiga game. No game data included.
+Inoffizieller Nachbau des Amiga-Spiels durch Fans. Spieldaten sind nicht enthalten.
+
+ENGLISH
+1. Put the images of your three original Black Crypt disks (*.adf) into the folder "disks".
+   Only the unmodified original works, no cracked version.
+2. Start black-crypt.exe.
+Move: arrow keys or W/A/S/D, turn: Q/E. Everything else with the mouse. Esc: load, save, quit. F11: full screen.
+Full controls and settings: README.md. Saved games are in the folder "spielstaende".
+
+DEUTSCH
+1. Die Abbilder deiner drei Black-Crypt-Originaldisketten (*.adf) in den Ordner "disks" legen.
+   Es geht nur das unveraenderte Original, keine Crackfassung.
+2. black-crypt.exe starten.
+Gehen: Pfeiltasten oder W/A/S/D, drehen: Q/E. Alles andere mit der Maus. Esc: Laden, Speichern, Beenden. F11: Vollbild.
+Ganze Steuerung und Einstellungen: README.de.md. Spielstaende liegen im Ordner "spielstaende".

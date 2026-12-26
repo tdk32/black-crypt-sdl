@@ -1,0 +1,21 @@
+# Originaldaten und daraus Erzeugtes gehoeren nicht ins Repo
+/original/**
+!/original/**/
+!/original/**/.gitkeep
+/re/ghidra/**
+!/re/ghidra/.gitkeep
+/re/captures/**
+!/re/captures/.gitkeep
+/build/
+/dist/
+/.vs/
+__pycache__/
+
+# Eigene Anweisungen fuer Claude Code, nur auf diesem PC
+/CLAUDE.local.md
+
+# Oertlich installierte Werkzeuge (docs/werkzeuge.md)
+/.tools/
+
+# Geklonte fremde Projekte (re/notes/quellen.md)
+/re/extern/
