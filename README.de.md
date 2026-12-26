@@ -3,10 +3,26 @@
 *[English version](README.md)*
 
 Inoffizieller, originalgetreuer Nachbau des Amiga-Dungeon-Crawlers **Black Crypt** (Raven Software, 1992) für heutige Windows-Rechner,
-neu geschrieben in C++20 mit SDL3. Er lädt die Originaldateien, **du brauchst also deine eigenen Originaldisketten**. Vom Spiel selbst ist
-hier nichts enthalten.
+neu geschrieben in C++20 mit SDL3. Er lädt die Originaldateien, **du brauchst also deine eigenen Originaldisketten**. Spieldateien sind hier
+nicht enthalten.
 
 Dies ist ein Fanprojekt. Es steht in keiner Verbindung zu Raven Software, Electronic Arts, Activision oder Microsoft.
+
+![Titelbild](docs/screenshots/title.png)
+
+Vier Helden, 13 Karten voller Monster, Fallen und Rätsel, gesehen durch ihre eigenen Augen.
+
+| | |
+|---|---|
+| ![Im Dunkeln wartet jemand](docs/screenshots/demon.png)<br>Im Dunkeln wartet jemand | ![Überflutete Ebenen](docs/screenshots/underwater.png)<br>Überflutete Ebenen |
+| ![Ein Treffer mit 15 Punkten](docs/screenshots/fight.png)<br>Ein Treffer mit 15 Punkten | ![Die violetten Hallen](docs/screenshots/spider.png)<br>Die violetten Hallen |
+| ![Inventar und Rüstung](docs/screenshots/inventory.png)<br>Inventar und Rüstung | ![Das Zauberbuch des Klerikers](docs/screenshots/spellbook.png)<br>Das Zauberbuch des Klerikers |
+
+Die Gruppe stellst du selbst zusammen: Kämpfer, Kleriker, Magier und Druide.
+
+![Gruppenerstellung](docs/screenshots/party.png)
+
+*Die Bilder stammen aus diesem Nachbau mit den Originaldateien. Die Grafik gehört ihren Inhabern.*
 
 ## Spielen
 
@@ -79,4 +95,4 @@ Spielstände, weder in Commits noch in Issues.
 ## Lizenz
 
 Der Code steht unter der [MIT-Lizenz](LICENSE). Sie gilt nur für die eigene Arbeit dieses Projekts, nicht für das Spiel Black Crypt, seine
-Daten, Namen und Marken; die gehören ihren Inhabern. Andere Quellen und Bestandteile: [THIRD-PARTY.md](THIRD-PARTY.md).
+Daten, Grafiken (auch nicht die Bildschirmfotos), Namen und Marken; die gehören ihren Inhabern. Andere Quellen und Bestandteile: [THIRD-PARTY.md](THIRD-PARTY.md).

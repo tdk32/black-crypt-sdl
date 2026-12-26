@@ -7,6 +7,7 @@ Code comments, notes and commit messages are in German (ASCII umlauts: ae, oe, u
 ## Rules
 - Never change, rename or delete anything in `original/`. Only read from it.
 - Never commit original data or anything made from it: pictures, sounds, saved games, disassembly, decompiled C, Ghidra projects, oracle data.
+  Only exception: the few screenshots in `docs/screenshots` for the README. Do not add more without asking the maintainer.
 - When in doubt, the Amiga version is right, including its quirks. Deliberate deviations must be an option that is off by default, or be
   listed in the notes with a reason (so far: two freezes, see `re/notes/durchspielen.md`).
 - Write findings to `re/notes/`: file, address or offset, evidence, and how sure it is: **Orakel** (compared with the running original

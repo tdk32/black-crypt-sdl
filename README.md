@@ -3,10 +3,26 @@
 *[Deutsche Fassung](README.de.md)*
 
 An unofficial, faithful remake of the Amiga dungeon crawler **Black Crypt** (Raven Software, 1992) for modern Windows, written from
-scratch in C++20 with SDL3. It loads the original game files, so **you need your own copy of the original disks**. Nothing of the game
-itself is included here.
+scratch in C++20 with SDL3. It loads the original game files, so **you need your own copy of the original disks**. No game files are
+included here.
 
 This is a fan project. It is not affiliated with or endorsed by Raven Software, Electronic Arts, Activision or Microsoft.
+
+![Title screen](docs/screenshots/title.png)
+
+Four heroes, 13 maps full of monsters, traps and riddles, seen through their own eyes.
+
+| | |
+|---|---|
+| ![Something is waiting in the dark](docs/screenshots/demon.png)<br>Something is waiting in the dark | ![Flooded levels](docs/screenshots/underwater.png)<br>Flooded levels |
+| ![A hit for 15 points](docs/screenshots/fight.png)<br>A hit for 15 points | ![The purple halls](docs/screenshots/spider.png)<br>The purple halls |
+| ![Inventory and armor](docs/screenshots/inventory.png)<br>Inventory and armor | ![The cleric's spell book](docs/screenshots/spellbook.png)<br>The cleric's spell book |
+
+You create your own party: fighter, cleric, magic user and druid.
+
+![Party creation](docs/screenshots/party.png)
+
+*Pictures taken from this remake running with the original files. The artwork belongs to its owners.*
 
 ## Play
 
@@ -97,4 +113,4 @@ commits nor in issues. `.gitignore` keeps the usual places out.
 ## License
 
 The code in this repository is under the [MIT license](LICENSE). That covers this project's own work only, not the game Black Crypt, its
-data, name or trademarks, which belong to their owners. Other sources and components: [THIRD-PARTY.md](THIRD-PARTY.md).
+data, artwork (including the screenshots), name or trademarks, which belong to their owners. Other sources and components: [THIRD-PARTY.md](THIRD-PARTY.md).
